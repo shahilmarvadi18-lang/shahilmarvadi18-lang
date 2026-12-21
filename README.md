@@ -1,6 +1,6 @@
 # Hi 👋, I'm Shahil Marvadi
 
-<h3 align="center">Computer Engineering Student</h3>
+<h3 align="center">Computer Engineering Student | Full-Stack Developer | AI/ML</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=shahilmarvadi18-lang&label=Profile%20Views&color=blue&style=flat-square" alt="Profile Views" />
@@ -8,167 +8,143 @@
 
 - 🎓 Computer Engineering student at **Government Engineering College, Gandhinagar**
 - 💻 Solved **500+ DSA problems using Java**
-- 🌐 Full-Stack Developer with MERN stack experience
-- 🤖 Artificial Intelligence and Machine Learning
-- 📊 Python, NumPy, Pandas and Data Science
-- 🚀 Passionate about building useful applications and solving problems
+- 🌐 Build full-stack applications with the **MERN stack**
+- 🤖 Work with **Artificial Intelligence, Machine Learning, and Data Science**
+- 🚀 Interested in building practical software and AI-powered applications
 
 ---
 
-### Competitive Programming Profiles:
+### Competitive Programming
 
-<p>
-  <a href="https://leetcode.com/u/ShahilMarvadi/"><img src="https://img.shields.io/badge/LEETCODE-FFA116?style=flat-square&logo=leetcode&logoColor=black" /></a>
-  <a href="https://www.geeksforgeeks.org/user/shahilma32lj/"><img src="https://img.shields.io/badge/GEEKSFORGEEKS-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" /></a>
-  <a href="https://codeforces.com/profile/shahilmarvadi18"><img src="https://img.shields.io/badge/CODEFORCES-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" /></a>
-  <a href="https://www.codechef.com/users/shahil_marvadi"><img src="https://img.shields.io/badge/CODECHEF-5B4638?style=flat-square&logo=codechef&logoColor=white" /></a>
-</p>
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/ShahilMarvadi/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/shahilma32lj/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/shahilmarvadi18)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/shahil_marvadi)
 
-### Connect with me:
+### Connect with me
 
-<p>
-  <a href="https://www.linkedin.com/in/shahil-marvadi-b8b898373/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="28" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/shahilmarvadi18-lang">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="28" alt="GitHub" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahil-marvadi-b8b898373/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/shahilmarvadi18-lang)
 
 ---
 
-### Technical Skills:
+### Technical Skills
 
 **Languages**
 
-<p>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-</p>
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Frontend**
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black" />
-</p>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![EJS](https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=ejs&logoColor=black)
 
-**Backend**
+**Backend & Frameworks**
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-</p>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 **Databases**
 
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-</p>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 **AI / ML & Data Science**
 
-<p>
-  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=flat-square" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data_Science-3670A0?style=flat-square" />
-</p>
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat-square)
 
-**Tools & Platforms**
+**Tools**
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
-### Specialized Skills
+### Core Areas
 
-- Competitive Programming
 - Data Structures & Algorithms
 - Object-Oriented Programming
-- MERN Stack Development
+- Full-Stack Web Development
 - REST API Development
-- Machine Learning
-- Data Analysis and Visualization
+- Machine Learning & Data Analysis
+- Computer Vision
 
 ---
 
 ### 🚀 Featured Projects
 
-#### 💪 IronPulse — AI Gym Coach
+#### 💪 [IronPulse — AI Gym Coach](https://github.com/shahilmarvadi18-lang/ironpulse)
 
-<a href="https://github.com/shahilmarvadi18-lang/ironpulse">
-  <img src="https://img.shields.io/badge/GITHUB-VIEW%20CODE-181717?style=flat-square&logo=github" />
-</a>
+[![View Code](https://img.shields.io/badge/GitHub-View%20Code-181717?style=flat-square&logo=github)](https://github.com/shahilmarvadi18-lang/ironpulse)
 
-An AI-powered gym coaching application with pose-based exercise tracking, repetition counting, workout assistance, and an AI coaching feature.
+A local workout coaching application that uses browser-camera pose tracking to estimate exercise repetitions and provide movement cues. Includes workout history and optional AI coaching.
 
-**Technologies:** React, FastAPI, SQLite, MediaPipe, Groq
+**Tech:** React, TypeScript, FastAPI, SQLite, MediaPipe, Groq
 
-<sub>🚧 Currently under development</sub>
+*Currently under development; no live demo yet.*
 
 ---
 
-#### 🌱 KhetSathi-AI
+#### 🌱 [KhetSathi AI — Digital Agriculture Companion](https://github.com/shahilmarvadi18-lang/KhetSathi-AI)
 
-<a href="https://github.com/shahilmarvadi18-lang/KhetSathi-AI">
-  <img src="https://img.shields.io/badge/GITHUB-VIEW%20CODE-181717?style=flat-square&logo=github" />
-</a>
-<a href="https://hackathon-1-reo5.onrender.com/">
-  <img src="https://img.shields.io/badge/LIVE-DEMO-2F8D46?style=flat-square&logo=render" />
-</a>
+[![View Code](https://img.shields.io/badge/GitHub-View%20Code-181717?style=flat-square&logo=github)](https://github.com/shahilmarvadi18-lang/KhetSathi-AI)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-2F8D46?style=flat-square&logo=render)](https://hackathon-1-reo5.onrender.com/)
 
-An AI-focused project in the agriculture domain, developed as a software project.
+A team-built agriculture platform bringing AI-assisted advisory, weather information, market information, alerts, calendar planning, and farmer journaling into one place.
+
+**Tech:** Next.js, React, TypeScript, Tailwind CSS, Supabase
 
 ---
 
-#### 🧠 Mental Health Score Predictor
+#### 🧠 [Student Mental Health Score Predictor](https://github.com/shahilmarvadi18-lang/MentalHealthScorePredictor)
 
-<a href="https://github.com/shahilmarvadi18-lang/MentalHealthScorePredictor">
-  <img src="https://img.shields.io/badge/GITHUB-VIEW%20CODE-181717?style=flat-square&logo=github" />
-</a>
-<a href="https://mentalhealthscorepredictor-1-vhcs.onrender.com">
-  <img src="https://img.shields.io/badge/LIVE-DEMO-2F8D46?style=flat-square&logo=render" />
-</a>
+[![View Code](https://img.shields.io/badge/GitHub-View%20Code-181717?style=flat-square&logo=github)](https://github.com/shahilmarvadi18-lang/MentalHealthScorePredictor)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-2F8D46?style=flat-square&logo=render)](https://mentalhealthscorepredictor-1-vhcs.onrender.com)
 
-A machine learning application focused on predicting mental-health-related scores using data-driven methods.
+A machine-learning project that estimates a score from survey inputs covering areas such as sleep, study habits, social media use, physical activity, and stress. It is an educational model, not a clinical assessment.
+
+**Tech:** Python, FastAPI, Scikit-learn, HTML, CSS, JavaScript
 
 ---
 
-#### 💻 HackIITG
+#### 🏛️ [Virasat — AI Heritage Research Platform](https://github.com/shahilmarvadi18-lang/HackIITG)
 
-<a href="https://github.com/shahilmarvadi18-lang/HackIITG">
-  <img src="https://img.shields.io/badge/GITHUB-VIEW%20CODE-181717?style=flat-square&logo=github" />
-</a>
-<a href="https://hackiitg.onrender.com/">
-  <img src="https://img.shields.io/badge/LIVE-DEMO-2F8D46?style=flat-square&logo=render" />
-</a>
+[![View Code](https://img.shields.io/badge/GitHub-View%20Code-181717?style=flat-square&logo=github)](https://github.com/shahilmarvadi18-lang/HackIITG)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-2F8D46?style=flat-square&logo=render)](https://hackiitg.onrender.com/)
 
-A hackathon software project built around a practical technology-based solution.
+A hackathon project focused on making India's cultural and architectural heritage easier to explore through archival search, an interactive map, connected historical information, and an AI research assistant.
+
+**Tech:** React, TypeScript, Tailwind CSS, Supabase, Gemini, Leaflet
 
 ---
 
-### 📊 GitHub Statistics
+### GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shahilmarvadi18-lang&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahilmarvadi18-lang&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shahilmarvadi18-lang&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahilmarvadi18-lang&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shahilmarvadi18-lang&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=shahilmarvadi18-lang&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
