@@ -3,9 +3,7 @@
 
 <h3 align="center">Computer Engineering Student | Full-Stack Developer | AI/ML</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shahilmarvadi18-lang&label=Profile%20Views&color=blue&style=flat-square" alt="Profile Views" />
-</p>
+
 
 - 🎓 Computer Engineering student at **Government Engineering College, Gandhinagar**
 - 💻 Solved **500+ DSA problems using Java**
